@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi there, I'm Aleron Vaz! 👋
 
-<!--
-**AleronVaz/AleronVaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a first-year **BCA Student** based in Goa, India, with a deep passion for **Cloud Computing** and **Backend Development**. I am currently focused on mastering the AWS ecosystem and building applications with Python.
 
-Here are some ideas to get you started:
+### ☁️ Cloud Journey
+- **AWS Certified:** Cloud Practitioner & AI/ML Foundations.
+- **Hands-on Experience:** EC2, S3, VPC Networking, IAM, and CloudFront.
+- **Current Goal:** Preparing for more advanced AWS certifications and seeking a Summer 2026 Internship.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Languages:** Python, C, HTML, CSS
+- **Cloud Platform:** Amazon Web Services (AWS)
+- **Tools:** Git, GitHub, VS Code
+
+### 📂 Featured Projects
+- [**Python Basic Projects**](https://github.com/AleronVaz/Python-basic-projects) - A collection of utility scripts including a Weather Planner and Discount Calculator.
+- **AWS Infrastructure Labs** - Hands-on deployment of core cloud services (Check out my LinkedIn for the visual proof!).
+
+### 📫 How to reach me
+- **LinkedIn:** www.linkedin.com/in/aleron-vaz-b98107299
+
+- **Learning Log:** Currently documenting my journey as a 1st-year BCA student.
+
+---
