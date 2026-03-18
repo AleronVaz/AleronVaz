@@ -17,7 +17,8 @@ I am a first-year **BCA Student** based in Goa, India, with a deep passion for *
 - **AWS Infrastructure Labs** - Hands-on deployment of core cloud services (Check out my LinkedIn for the visual proof!).
 
 ### 📫 How to reach me
-- **LinkedIn:** www.linkedin.com/in/aleron-vaz-b98107299
+- **LinkedIn:** www.linkedin.com/in/aleronvaz
+
 
 - **Learning Log:** Currently documenting my journey as a 1st-year BCA student.
 
