@@ -5,7 +5,7 @@ I am a first-year **BCA Student** based in Goa, India, with a deep passion for *
 ### ☁️ Cloud Journey
 - **AWS Certified:** Cloud Practitioner & AI/ML Foundations.
 - **Hands-on Experience:** EC2, S3, VPC Networking, IAM, and CloudFront.
-- **Current Goal:** Preparing for more advanced AWS certifications and seeking a Summer 2026 Internship.
+
 
 ### 🛠 Tech Stack
 - **Languages:** Python, C, HTML, CSS
